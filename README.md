@@ -6,6 +6,8 @@ A racing-style watchface with a working GPS speedometer for the Pebble Round 2 (
 
 It uses only the phone's GPS, so it works while Google Maps (or any other navigation app) is running. It does not read anything from Google Maps.
 
+> This is a speedometer, not a high score meter. Please don't speed.
+
 ## Look
 
 White dial, 0-120 mph, red band from 100 mph, red needle, black center hub and a mechanical-style odometer at the bottom.
@@ -38,8 +40,6 @@ White dial, 0-120 mph, red band from 100 mph, red needle, black center hub and a
     pebble build
     pebble install --emulator gabbro      # look at it first
     pebble install --phone <phone IP>     # then the watch
-
-Or import into CloudPebble: https://cloudpebble.repebble.com/ide/import/github/brooks2564/Pebble-Redline
 
 The Pebble phone app needs location set to "Allow all the time", with precise location on.
 
