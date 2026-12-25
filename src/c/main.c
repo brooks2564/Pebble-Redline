@@ -168,7 +168,7 @@ static void draw_odometer(GContext *ctx, GPoint c) {
       graphics_fill_rect(ctx, GRect(x + i * w, y, w, h), 0, GCornerNone);
     }
     char d[2] = { '0' + v % 10, 0 };
-    text(ctx, d, s_font_mid, GColorWhite, x + i * w + w / 2, y - 1, w + 4, 24);
+    text(ctx, d, s_font_mid, GColorWhite, x + i * w + w / 2 + 1, y - 1, w + 4, 24);  // +1: LECO digits sit 1px left of center
     if (i) {
       graphics_context_set_stroke_color(ctx, GColorDarkGray);
       graphics_context_set_stroke_width(ctx, 1);
